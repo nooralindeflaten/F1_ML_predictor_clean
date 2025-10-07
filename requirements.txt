@@ -1,0 +1,11 @@
+# Core
+fastf1
+pandas
+tqdm
+requests
+
+# Optional / for later
+# matplotlib
+# seaborn
+# numpy
+# scikit-learn

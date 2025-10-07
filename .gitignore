@@ -1,0 +1,12 @@
+cat > .gitignore << 'EOF'
+data/cache/
+data/raw/
+**/*.sqlite
+**/*.pkl
+**/*.parquet
+**/*.feather
+.ipynb_checkpoints/
+__pycache__/
+*.pyc
+.DS_Store
+EOF

@@ -1,0 +1,264 @@
+Apr 7, 2025
+
+
+16:44:17 — ./monaco_simulation/lap_utils.py
+
+16:45:34 — ./initial_explorations/exploratory_analysis.ipynb✅
+
+17:14:55 — ./fetch_race_results.py ✅
+
+17:27:58 — ./preprocess_race_results.py ✅
+
+19:23:32 — ./fetch_telemetry.py ✅
+
+Apr 8, 2025
+
+13:41:01 — ./explore_cache_attributes.py✅
+
+16:11:57 — ./fetch_data_from_cache.py ✅
+
+17:11:10 — ./session_handler.py✅
+
+17:42:07 — ./fetch_sessions.py✅
+
+22:41:20 — ./pre_process_lando_monaco.py✅
+
+Apr 9, 2025
+
+18:55:50 — ./lando_monaco_2023.csv✅
+
+Apr 10, 2025
+
+00:28:37 — ./initial_explorations/2022MonacoGrandPrix-8-LECVER.png✅
+
+Apr 22, 2025
+
+13:50:12 — ./initial_explorations/free_practice_analysis.ipynb✅
+
+17:04:01 — ./leclerc_2022_monaco_fp1.csv✅
+
+17:04:01 — ./leclerc_2022_monaco_fp2.csv✅
+
+17:04:01 — ./leclerc_2022_monaco_fp3.csv✅
+
+Apr 23, 2025
+
+15:02:34 — ./monaco_simulation/scripts_models/data_retriever.py✅
+
+16:43:52 — ./monaco_simulation/circuit_utils.py✅
+
+17:25:16 — ./monaco_simulation/corner_analysis.ipynb✅
+
+17:32:43 — ./__pycache__/feature_engineering.cpython-311.pyc (cache)
+
+19:54:34 — ./monaco_simulation/scripts_models/__pycache__/data_retriever.cpython-311.pyc (cache)
+
+23:34:32 — ./monaco_simulation/monaco_baseline.py✅
+
+23:34:48 — ./monaco_simulation/fetch_monaco_data.py✅
+
+23:35:12 — ./monaco_simulation/monaco_baseline_exploration.ipynb✅
+
+Apr 24, 2025
+
+00:53:01 — ./monaco_simulation/__pycache__/monaco_baseline.cpython-311.pyc (cache)
+
+13:23:46 — ./.DS_Store (finder metadata)
+
+14:16:14 — ./monaco_simulation/tire_model.py✅
+
+14:18:52 — ./monaco_simulation/weather_rules.py✅
+
+14:18:25 — ./monaco_simulation/compare_real_and_sim.py✅
+
+14:45:14 — ./batch_monaco_tyre.py✅
+
+Apr 25, 2025
+
+17:04:48 — ./laps_with_weather_monaco.pkl✅
+
+19:21:03 — ./monaco_simulation/__init__.py
+
+23:22:57 — ./monaco_simulation/explore_tire_model.ipynb
+
+23:25:57 — ./monaco_simulation/train_tire_model.py
+
+Apr 26, 2025
+
+00:47:44 — ./monaco_simulation/tire_model_poly2.pkl
+
+16:57:54 — ./monaco_timing_add.py✅
+
+17:58:54 — ./monaco_simulation/data_merger.py✅
+
+18:45:38 — ./monaco_simulation/__pycache__/data_merger.cpython-311.pyc (cache)
+
+20:05:40 — ./laps_with_weather_gaps_monaco.pkl✅
+
+20:11:42 — ./monaco_simulation/train_traffic_model.py✅
+
+22:00:07 — ./monaco_simulation/clustering_model_monaco.ipynb✅
+
+22:13:12 — ./monaco_simulation/tire_model_poly2_mapped.pkl
+
+22:40:43 — ./monaco_simulation/cluster_tire_models/tire_model_cluster0.pkl
+
+22:40:43 — ./monaco_simulation/cluster_tire_models/tire_model_cluster1.pkl
+
+22:40:43 — ./monaco_simulation/cluster_tire_models/tire_model_cluster2.pkl
+
+22:40:43 — ./monaco_simulation/cluster_tire_models/tire_model_cluster3.pkl
+
+Apr 27, 2025
+
+12:19:26 — ./monaco_simulation/.DS_Store (finder metadata)
+
+13:25:12 — ./.DS_Store (finder metadata)
+
+13:37:32 — ./monaco_simulation/__pycache__/weather_rules.cpython-311.pyc (cache)
+
+14:35:18 — ./initial_explorations/real_life_tyre_models/ultimate_tire_model_poly2.pkl
+
+15:40:59 — ./planning/testing_driver_profile.ipynb
+
+15:44:49 — ./monaco_simulation/__pycache__/lap_utils.cpython-311.pyc (cache)
+
+15:45:29 — ./monaco_simulation/__pycache__/car_data_utils.cpython-311.pyc (cache)
+
+17:56:11 — ./initial_explorations/driver_telemetry.py
+
+17:58:47 — ./monaco_simulation/tire_models_v3/tire_model_hard.pkl
+
+20:20:35 — ./initial_explorations/real_life_tyre_models/tire_model_hard.pkl
+
+20:20:35 — ./initial_explorations/real_life_tyre_models/tire_model_medium.pkl
+
+20:20:35 — ./initial_explorations/real_life_tyre_models/tire_model_soft.pkl
+
+20:52:12 — ./initial_explorations/real_life_tyre_models/tire_model_hard_clean_data.pkl
+
+20:52:12 — ./initial_explorations/real_life_tyre_models/tire_model_medium_clean_data.pkl
+
+20:52:12 — ./initial_explorations/real_life_tyre_models/tire_model_soft_clean_data.pkl
+
+20:57:36 — ./initial_explorations/tyremodelv03.py
+
+Apr 28, 2025
+
+00:01:18 — ./initial_explorations/real_life_lap_exploration.ipynb
+
+20:10:51 — ./initial_explorations/new_idea_components/driver_profile_v2.py
+
+20:11:03 — ./initial_explorations/new_idea_components/tire_profile_v2.py
+
+20:11:15 — ./initial_explorations/new_idea_components/track_profile_v2.py
+
+20:12:39 — ./initial_explorations/new_idea_components/fuel_load_burn_v2.py
+
+20:12:58 — ./initial_explorations/new_idea_components/car_compatibility.py
+
+20:33:08 — ./initial_explorations/new_idea_components/master_notebook_v2.ipynb
+
+21:46:15 — ./initial_explorations/new_idea_components/car_profile.py
+
+Apr 29, 2025
+
+14:18:06 — ./initial_explorations/new_idea_components/driver_telemetry_v2.py
+
+15:46:24 — ./initial_explorations/new_idea_components/build_event_circuit.py
+
+18:17:14 — ./initial_explorations/new_idea_components/event_profiles.py
+
+21:42:02 — ./initial_explorations/new_idea_components/event_utils.py
+
+22:55:23 — ./initial_explorations/new_idea_components/__pycache__/driver_telemetry_v2.cpython-311.pyc (cache)
+
+Apr 30, 2025
+
+01:18:22 — ./initial_explorations/new_idea_components/__pycache__/track_profile_v2.cpython-311.pyc (cache)
+
+02:06:43 — ./true_apexes.csv
+
+May 22, 2025
+
+21:45:47 — ./driver_test.py
+
+21:54:26 — ./initial_explorations/new_idea_components/__init__.py
+
+21:54:57 — ./__init__.py
+
+21:55:43 — ./initial_explorations/__init__.py
+
+22:00:54 — ./__pycache__/__init__.cpython-311.pyc (cache)
+
+22:00:55 — ./initial_explorations/new_idea_components/__pycache__/driver_profile_v2.cpython-311.pyc (cache)
+
+22:00:55 — ./initial_explorations/new_idea_components/__pycache__/__init__.cpython-311.pyc (cache)
+
+22:00:55 — ./__pycache__/__init__.cpython-311.pyc (cache)
+
+May 22–23, 2025
+
+May 22 23:01:09 — ./__pycache__/driver_test.cpython-311.pyc (cache)
+
+May 22 23:05:51 — ./initial_explorations/__pycache__/driver_telemetry.cpython-311.pyc (cache)
+
+May 22 23:31:22 — ./initial_explorations/__pycache__/driver_profile.cpython-311.pyc (cache)
+
+May 22 23:35:02 — ./initial_explorations/.DS_Store (finder metadata)
+
+May 23 01:04:18 — ./max_score.csv
+
+May 23 01:15:08 — ./max_aggr.csv
+
+May 23 22:36:58 — ./final_driver_analysis.ipynb
+
+May 27, 2025
+
+08:08:24 — ./verstappen_analysis.ipynb
+
+Jun 12, 2025
+
+18:14:20 — ./geometrick_track_profile.py
+
+Sep 29, 2025
+
+00:57:23 — ./initial_explorations/2022Race-RaceLECvsVER.png
+
+00:09:05 — ./animation_lap.py
+
+01:46:13 — ./f1_dark_telemetry_anim.py
+
+03:40:46 — ./aggression_scores.png
+
+Sep 30, 2025
+
+04:28:02 — ./.DS_Store (finder metadata)
+
+05:02:27 — ./initial_explorations/new_idea_components/.DS_Store (finder metadata)
+
+21:54:26 — ./__init__.py (duplicate timestamp as above listing you pasted)
+
+22:00:55 — ./__pycache__/__init__.cpython-311.pyc (cache)
+
+monaco_simulation/monaco_test_simulator.py
+
+monaco_simulation/strategy_generator.py
+
+monaco_simulation/baby_strategist_ai.py
+
+monaco_simulation/README.md
+
+monaco_simulation/__init__.py
+
+monaco_simulation/car_data_utils.py
+
+monaco_simulation/scripts_models/data_retriever.py
+
+monaco_simulation/tire_models_v3/tire_model_hard.pkl
+
+monaco_simulation/tire_models_v3/tire_model_medium.pkl
+
+monaco_simulation/tire_models_v3/tire_model_soft.pkl
+
+monaco_simulation/tire_models_v4/tire_model_combined.pkl

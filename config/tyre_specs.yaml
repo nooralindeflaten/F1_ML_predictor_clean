@@ -1,0 +1,80 @@
+Monaco:
+  2019:
+    # Extra intermediate set before P3?
+    p3_extra_sets:
+      intermediate: 1
+    # (Fill in pressures, camber, blanket & cold‐curve if you ever need them)
+  2021:
+    p3_extra_sets:
+      intermediate: 0
+  2022:
+    p3_extra_sets:
+      intermediate: 0
+    # From “Pit Lane Drawing … and Pirelli Preview”:
+    compounds:
+      slicks: [C3, C4]
+      q3: C4
+      race: [C3, C4]
+    pressures:
+      front:
+        slicks: 21.0   # psi
+        intermediate: 23.0
+        wet: 21.0
+      rear:
+        slicks: 20.0
+        intermediate: 20.5
+        wet: 18.5
+    camber_limit:
+      front: -2.50    # degrees
+      rear:  -3.50
+    running_pressure:
+      front: 24.5     # psi (stabilised)
+      rear:  22.5
+    blankets:
+      allowed: true
+      max_heating_time:
+        slicks:    "2h"
+        intermediate: "2h"
+        wet:       "2h"
+    cold_pressure_curve:
+      front:
+        slope:     0.112
+        ref_temp:  70    # °C
+      rear:
+        slope:     0.100
+        ref_temp:  70
+  2023:
+    p3_extra_sets:
+      intermediate: 0
+    compounds:
+      slicks: [C3, C4]
+      q3: C5
+      race: [C3, C4]
+    pressures:
+      front:
+        slicks: 21.0
+        intermediate: 21.0
+        wet: 18.5
+      rear:
+        slicks: 19.5
+        intermediate: 19.5
+        wet: 16.0
+    camber_limit:
+      front: -2.50
+      rear:  -3.50
+    running_pressure:
+      front: 22.5
+      rear:  21.0
+    blankets:
+      allowed: false
+      max_heating_time:
+        slicks:    "2h"
+        intermediate: "2h"
+        wet:       "2h"
+    cold_pressure_curve:
+      front:
+        slope:    0.112
+        ref_temp: 70
+      rear:
+        slope:    0.108
+        ref_temp: 70
